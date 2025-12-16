@@ -1,0 +1,219 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Heebo', sans-serif;
+  background: #f4f1ec;
+  direction: rtl;
+  color: #2c2c2c;
+}
+
+/* ===== HERO ===== */
+.hero {
+  height: 50vh;
+  background: url(../public/images/1.jpeg) center/cover no-repeat;
+  display: flex;
+  align-items: center; 
+  justify-content: center;
+  position: relative;
+  display: block ;
+   
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 4rem;
+  margin: 0;
+}
+
+.hero p {
+  font-size: 1.3rem;
+  margin: 15px 0 30px;
+}
+
+.hero-btn {
+  display: inline-block;
+  justify-items: center;
+  background: #c0392b;
+  color: #fff;
+  padding: 14px 40px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+
+/* ===== MENU ===== */
+.menu {
+  padding: 90px 20px;
+  max-width: 1300px;
+  margin: auto;
+}
+
+.menu h2 {
+  text-align: center;
+  font-size: 2.8rem;
+  margin-bottom: 60px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 35px;
+}
+
+.menu-card {
+  background: #fff;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.2);
+}
+
+.menu-card img {
+
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+.menu-card h3 {
+  margin: 20px;
+  font-size: 1.3rem;
+}
+
+.menu-card span {
+  display: block;
+  margin: 0 20px 25px;
+  font-size: 1.2rem;
+  color: #c0392b;
+  font-weight: bold;
+}
+
+/* ===== ABOUT ===== */
+.about {
+  background: #2c2c2c;
+  color: #fff;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.about h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.about p {
+  max-width: 700px;
+  margin: auto;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+/* ===== CONTACT ===== */
+.contact {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 2.4rem;
+}
+
+.whatsapp-btn {
+  display: inline-block;
+  margin-top: 30px;
+  background: #25D366;
+  color: #fff;
+  padding: 15px 45px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 1.2rem;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background: #111;
+  color: #aaa;
+  padding: 25px;
+  text-align: center;
+  font-size: .9rem;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.8rem;
+  }
+
+  .menu h2 {
+    font-size: 2.2rem;
+  }
+}
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .hero-btn {
+    padding: 12px 30px;
+    font-size: 1rem;
+  }
+}
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: #fff;
+  padding: 20px;
+  border-radius: 16px;
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+  position: relative;
+}
+
+.modal img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
